@@ -1,0 +1,23 @@
+[project]
+name = "langgraph-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4",
+    "langchain-community",
+    "tiktoken",
+    "langchainhub",
+    "langchain",
+    "langgraph",
+    "tavily-python",
+    "langchain-openai",
+    "python-dotenv",
+    "black",
+    "isort",
+    "pytest",
+    "langchain-chroma",
+    "langchain-text-splitters>=1.1.2",
+    "langchain-tavily>=0.2.18",
+]
